@@ -2,7 +2,7 @@
   "versionCode": 2,
   "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/yashvinodbhaipatel/my-app-updates/main/app-v2.0.apk",
-  "sha256": "d2fce9d1d4167defc072d277dc18cb190574fc4560a371ec22b9e8725789fceb",
+ "sha256": "cea36ac44e2925118033680826fe2974cd8b40445d2178aef8f2ed7a92c5845d",
   "releaseNotes": "Version 2.0 signed release with SMS Read permission.",
   "forceUpdate": true
 }
