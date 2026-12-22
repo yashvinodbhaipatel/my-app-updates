@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/yashvinodbhaipatel/my-app-updates/releases/download/v2.0/app-v2.0.apk",
+  "sha256": "907a2dd672b2ef337ec066ea97d70fff7b9597ea00d2cf06877190c76f311af4",
+  "releaseNotes": "Version 2.0 update with improvements and bug fixes.",
+  "forceUpdate": false
+}
